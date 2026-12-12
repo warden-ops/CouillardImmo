@@ -1,7 +1,7 @@
 {
   "courtier": "Layna Couillard",
   "source": "https://propriodirect.com/layna-couillard/",
-  "miseAJour": "2026-12-02 02:58",
+  "miseAJour": "2026-12-11 22:21",
   "inscriptions": [
     {
       "mls": "9005592",
@@ -26,18 +26,6 @@
       "statut": "",
       "photo": "https://cdn.propriodirect.com/pd/listings/24971501/medium/Property_24971501_Photo_110695930_20261106144819000.jpg",
       "url": "https://propriodirect.com/chaudiere-appalaches/saint-georges/maison-de-plain-pied-a-vendre/11320-3e-avenue-24971501"
-    },
-    {
-      "mls": "24060099",
-      "prix": null,
-      "adresse": "520, 143e Rue",
-      "ville": "Saint-Georges",
-      "type": "Maison de plain-pied",
-      "chambres": 3,
-      "sallesDeBain": 2,
-      "statut": "vendu",
-      "photo": "https://cdn.propriodirect.com/pd/listings/24060099/medium/Property_24060099_Photo_110443170_20261021165159000.jpg",
-      "url": "https://propriodirect.com/chaudiere-appalaches/saint-georges/maison-de-plain-pied-a-vendre/520-143e-rue-24060099"
     }
   ]
 }
